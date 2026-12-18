@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="354" viewBox="0 0 900 354">
+<rect width="900" height="100%" fill="#070b14"/>
+<text x="36" y="44" font-family="sans-serif" font-size="26" font-weight="bold" fill="#f1f5f9">ARA 2057 — Universal Basic Services Notebook</text>
+<text x="36" y="70" font-family="sans-serif" font-size="15" fill="#94a3b8">Service value (0-100) · demo 2026-12-18</text>
+<text x="36" y="116" font-family="sans-serif" font-size="16" fill="#e2e8f0">Housing repairs</text>
+<rect x="300" y="96" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="96" width="304.1" height="24" rx="12" fill="#2dd4bf"/>
+<text x="776" y="116" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2dd4bf">66.1</text>
+<text x="36" y="160" font-family="sans-serif" font-size="16" fill="#e2e8f0">Broadband</text>
+<rect x="300" y="140" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="140" width="303.6" height="24" rx="12" fill="#2dd4bf"/>
+<text x="776" y="160" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2dd4bf">66.0</text>
+<text x="36" y="204" font-family="sans-serif" font-size="16" fill="#e2e8f0">Transit pass</text>
+<rect x="300" y="184" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="184" width="275.1" height="24" rx="12" fill="#2dd4bf"/>
+<text x="776" y="204" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2dd4bf">59.8</text>
+<text x="36" y="248" font-family="sans-serif" font-size="16" fill="#e2e8f0">Childcare</text>
+<rect x="300" y="228" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="228" width="268.2" height="24" rx="12" fill="#2dd4bf"/>
+<text x="776" y="248" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2dd4bf">58.3</text>
+<text x="36" y="292" font-family="sans-serif" font-size="16" fill="#e2e8f0">Libraries</text>
+<rect x="300" y="272" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="272" width="265.4" height="24" rx="12" fill="#2dd4bf"/>
+<text x="776" y="292" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2dd4bf">57.7</text>
+<text x="36" y="336" font-family="sans-serif" font-size="16" fill="#e2e8f0">Primary care</text>
+<rect x="300" y="316" width="460" height="24" rx="12" fill="#1e293b"/>
+<rect x="300" y="316" width="253.9" height="24" rx="12" fill="#2dd4bf"/>
+<text x="776" y="336" font-family="sans-serif" font-size="17" font-weight="bold" fill="#2dd4bf">55.2</text>
+</svg>
