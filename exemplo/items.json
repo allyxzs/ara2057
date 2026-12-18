@@ -1,0 +1,40 @@
+{
+  "items": [
+    {
+      "name": "Transit pass",
+      "benefit": 85,
+      "coverage_gap_pct": 45,
+      "cost_per_capita": 120
+    },
+    {
+      "name": "Broadband",
+      "benefit": 88,
+      "coverage_gap_pct": 38,
+      "cost_per_capita": 60
+    },
+    {
+      "name": "Childcare",
+      "benefit": 94,
+      "coverage_gap_pct": 52,
+      "cost_per_capita": 180
+    },
+    {
+      "name": "Libraries",
+      "benefit": 72,
+      "coverage_gap_pct": 20,
+      "cost_per_capita": 25
+    },
+    {
+      "name": "Primary care",
+      "benefit": 96,
+      "coverage_gap_pct": 30,
+      "cost_per_capita": 150
+    },
+    {
+      "name": "Housing repairs",
+      "benefit": 80,
+      "coverage_gap_pct": 58,
+      "cost_per_capita": 90
+    }
+  ]
+}
